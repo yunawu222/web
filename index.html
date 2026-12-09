@@ -1,23 +1,208 @@
-<!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="UTF-8">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101923" />
+  <meta name="description" content="Winter Beats Brussels — a new winter music gathering by Tomorrowland." />
+  
+  <!-- 外部字体和 CSS 引入 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <title>Winter Beats Brussels — Tomorrowland</title>
+</head>
+<body>
+  
+  <!-- Navigation bar-->
+  <header class="topbar">
+    <a class="brand-mark" href="#top">
+      <img src="image/brand.png" alt="Logo" />
+    </a>
+    <button class="hamburger">☰</button>
+    
+    <nav class="navlinks">
+      <div class="festival-menu">
+        <button class="festival-trigger">
+          Festivals &amp; Events <span class="chevron"></span>
+        </button>
+        
+  
+        <div class="festival-dropdown" id="festivalDropdown" hidden>
+          <a href="#top">Welcome</a>
+          <a href="#tickets">Passes &amp; Packages</a>
+          <a href="#tickets">Tickets</a>
+          <a href="#tickets">Store</a>
+          <a href="#lineup">Line-Up</a>
+          <a href="#details">FAQ</a>
+        </div>
+      </div>
+      <a href="#lineup">Experiences</a>
+      <a href="#lineup">Music</a>
+      <a href="#tickets">Store</a>
+      <a href="#details">Stories</a>
+      <button class="nav-event" data-scroll="details">More…</button>
+    </nav>
+    
+    <button class="profile">
+      <img src="image/icon-profile.svg" alt="Profile" />
+    </button>
+  </header>
+  
 
-		<!-- CSS Files -->
-		<link rel="stylesheet" href="css/reset.css" />
-		<link rel="stylesheet" href="css/style.css" />
+  <section class="hero" id="top">
+    <img class="hero-art" src="image/pure-background.jpg" alt="Brussels Skyline" />
+    <div class="hero-copy">
+      <p class="hero-kicker">Winter Doesn’t Pause The Music.</p>
+      <img class="hero-wordmark" src="image/tomorrowland-wordmark.png" alt="Tomorrowland" />
+      <h1><span>Winter Beats</span> <span>Brussels</span></h1>
+      <p class="hero-date">Friday, February 12 <span>— Opening Night</span></p>
+    </div>
+    <img class="hero-poster" src="image/winter-beats-poster.png" alt="Poster" />
+  </section>
+  
+  <main>
 
-		<!-- All JS Files -->
-		<script type="text/javascript" src="js/script.js"></script>
-	
-		<title>Title of Your Website</title>
-	
-	</head>
+    <section class="section" id="lineup">
+      <h2 class="section-title accent">HEADLINERS</h2>
+      <div class="lineup">
+        <article class="artist">
+          <img src="image/artists1.jpg" alt="Dimitri Vegas" />
+          <div class="artist-name">Dimitri Vegas<small>&amp; Like Mike</small></div>
+        </article>
+        <article class="artist">
+          <img src="image/artists2.jpg" alt="Charlotte de Witte" />
+          <div class="artist-name">Charlotte<small>de Witte</small></div>
+        </article>
+        <article class="artist">
+          <img src="image/artists3.jpg" alt="Lost Frequencies" />
+          <div class="artist-name">Lost Frequencies</div>
+        </article>
+        <article class="artist">
+          <img src="image/artists4.jpg" alt="Timmy Trumpet" />
+          <div class="artist-name">Timmy Trumpet</div>
+        </article>
+      </div>
+      <p class="tagline">Euphoric house, hard techno &amp; global dance anthems on one winter stage.</p>
+    </section>
+    
+    <!-- 购票区域 -->
+    <section class="section tickets-section" id="tickets">
+      <h2 class="section-title accent">SECURE YOUR PASS</h2>
+      <div class="ticket-box">
+        <div class="ticket-grid">
+          <button class="ticket" data-ticket="General Admission | Single Day">
+            <span class="radio"></span>
+            <h3>General Admission | Single Day</h3>
+            <p>Limited entry into mainstage action shows on one winter stage.</p>
+          </button>
+          
+          <button class="ticket" data-ticket="Amelie Lens">
+            <span class="radio"></span>
+            <h3>Amelie Lens</h3>
+            <p>Limited at Winter. Mainstage. Artcenter tomorrow, flexibly single.</p>
+          </button>
+          
+          <button class="ticket selected" data-ticket="Winter Multi-Day Pass">
+            <span class="radio"></span>
+            <h3>Winter Multi-Day Pass</h3>
+            <p>All three days, all stages. The full weekend from Friday’s opening beat to Sunday’s closing fireworks.</p>
+          </button>
+          
+          <button class="ticket" data-ticket="Group Bundle">
+            <span class="radio"></span>
+            <h3>Group Bundle</h3>
+            <p>The same full-weekend access, with a group discount on every pass.</p>
+          </button>
+          
+          <button class="ticket" data-ticket="VIP Crystal Garden">
+            <span class="radio"></span>
+            <h3>VIP Crystal Garden</h3>
+            <p>Fast-lane entry, the heated VIP Crystal Garden lounge, private bars and the best Mainstage view.</p>
+          </button>
+        </div>
+        
+        <button class="buy-button" id="openCheckout">Book Your Winter Ticket <span>→</span></button>
+        <p class="ticket-note">Limited winter capacity. All tickets include mainstage access, heated lounge zones, winter food market &amp; fireworks show. 18+ only.</p>
+      </div>
+    </section>
+    
+    <!-- 详情区域 -->
+    <section class="details" id="details">
+      <article class="detail">
+        <h2>Location</h2>
+        <div class="detail-card">
+          <div class="detail-icon"><img src="image/icon-location.svg" alt="" /></div>
+          <strong>Boom, Belgium</strong>
+          <span>Tomorrowland<br/>Main Site</span>
+        </div>
+      </article>
+      
+      <article class="detail">
+        <h2>Date</h2>
+        <div class="detail-card">
+          <div class="detail-icon"><img src="image/icon-date.svg" alt="" /></div>
+          <strong>Winter Edition</strong>
+          <span>February 12–14, 2027<br/>Friday – Sunday</span>
+        </div>
+      </article>
+      
+      <article class="detail">
+        <h2>Highlights</h2>
+        <div class="detail-card">
+          <div class="detail-icon"><img src="image/icon-highlights.svg" alt="" /></div>
+          <strong>Winter Sculpture</strong>
+          <span>Mainstage | Pyrotechnic Show | Belgian Food Village | Indoor Warm Lounges | Art Installations</span>
+        </div>
+      </article>
+    </section>
+  </main>
+  
+  <!-- 页脚 -->
+  <footer>
+    <p class="footer-quote">Yesterday is History, Today is a Gift, Tomorrow is Mystery</p>
+    <div class="footer-line"></div>
+    <p class="hashtag">#TomorrowlandWinterBeats</p>
+    <p class="copyright">© Tomorrowland</p>
+  </footer>
+  
 
-	<body>
+  <div class="modal" id="checkout">
+    <div class="dialog">
+      <button class="close">×</button>
+      
+      <h2>Your winter starts here</h2>
+      <p class="dialog-copy">Choose your pass and leave your details. We’ll keep your selection ready.</p>
+      
+      <div class="order-summary">
+        <span>SELECTED PASS</span>
+        <strong id="selectedPass">Winter Multi-Day Pass</strong>
+      </div>
+      
+     
+      <form id="checkoutForm">
+        <label class="field">
+          Your name
+          <input name="name" autocomplete="name" placeholder="Name" required />
+        </label>
+        
+        <label class="field">
+          Email address
+          <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+        </label>
+        
+        <button class="confirm" type="submit">Continue to tickets →</button>
+        
+
+        <div class="success">Your pass selection is ready. Thanks — you can close this window.</div>
+      </form>
+      
+    </div>
+  </div>
 
 
-
-	</body>
-
+  <script src="js/script.js" defer></script>
+</body>
 </html>
